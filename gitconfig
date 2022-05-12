@@ -46,6 +46,13 @@
 
 [branch "master"]
   mergeoptions = --no-edit
+
 [user]
 	email = valerieschraauwers@gmail.com
 	name = Valerie Schraauwers
+
+[pull]
+  rebase = false
+
+[init]
+  defaultBranch = master
