@@ -2,6 +2,7 @@
 	"bootstrapped": true,
 	"in_process_packages":
 	[
+		"Package Control",
 	],
 	"installed_packages":
 	[
@@ -13,8 +14,9 @@
 		"ERB Snippets",
 		"Git",
 		"GitGutter",
+		"MarkdownPreview",
 		"Package Control",
 		"SCSS",
-		"Solarized Color Scheme"
-	]
+		"Solarized Color Scheme",
+	],
 }
